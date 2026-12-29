@@ -29,6 +29,7 @@ The website supports Persian and English languages and includes an admin dashboa
 ## Technologies Used
 
 ### Frontend
+
 - React
 - TypeScript
 - Vite
@@ -38,6 +39,7 @@ The website supports Persian and English languages and includes an admin dashboa
 - Lucide React
 
 ### Backend
+
 - Node.js
 - Express.js
 - TypeScript
@@ -50,8 +52,11 @@ The website supports Persian and English languages and includes an admin dashboa
 
 ```text
 sajjad-portfolio/
+├── .github/
+│   └── workflows/
 ├── backend/
 │   ├── prisma/
+│   │   └── migrations/
 │   ├── scripts/
 │   └── src/
 ├── frontend/
@@ -72,8 +77,8 @@ sajjad-portfolio/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/OkhayriDeveloper/my-projects.git
-cd my-projects/sajjad-portfolio
+git clone https://github.com/OkhayriDeveloper/sajjad-portfolio.git
+cd sajjad-portfolio
 ```
 
 ### 2. Setup Frontend
@@ -89,7 +94,7 @@ Create a `.env` file based on `.env.example` and configure the API URL:
 VITE_API_URL=http://localhost:5000/api
 ```
 
-Start the frontend:
+Start the frontend development server:
 
 ```bash
 npm run dev
@@ -132,7 +137,7 @@ npm run dev
 **Sajjad Okhayri**
 
 - GitHub: [@OkhayriDeveloper](https://github.com/OkhayriDeveloper)
-- Repository: [My Projects](https://github.com/OkhayriDeveloper/my-projects)
+- Repository: [Sajjad Portfolio](https://github.com/OkhayriDeveloper/sajjad-portfolio)
 
 ## License
 
