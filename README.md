@@ -2,10 +2,6 @@
 
 A modern, responsive, bilingual personal portfolio website built to showcase my skills, projects, and articles.
 
-## Live Demo
-
-**[View Portfolio Website](https://okhayrideveloper.github.io/sajjad-portfolio/)**
-
 ## About The Project
 
 Sajjad Portfolio is a full-stack personal portfolio website designed to introduce my professional profile and showcase my web development projects.
@@ -133,6 +129,10 @@ npm run dev
 | Health Check | http://localhost:5000/api/health |
 
 ## Developer
+
+## 🌐 Live Demo
+
+**[View Portfolio Website](https://sajjad-okhayri.vercel.app/)**
 
 **Sajjad Okhayri**
 
